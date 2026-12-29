@@ -9,6 +9,7 @@
       "file": "media/lhi-cube-motion-1.mp4",
       "description": "The logo’s white square turning like a cube on black",
       "controls": false,
+      "sound": false,
       "_block": "clip"
     },
     {
@@ -35,6 +36,7 @@
       "file": "media/lhi-cube-motion-2.mp4",
       "description": "A framed screen on a wall showing the animated logo",
       "controls": false,
+      "sound": false,
       "_block": "clip"
     },
     {
@@ -73,6 +75,7 @@
       "file": "media/lhi-website-motion.mp4",
       "description": "The university website on a desktop screen",
       "controls": false,
+      "sound": false,
       "_block": "clip"
     },
     {
@@ -88,7 +91,7 @@
     },
     {
       "label": "The headline typeface, by Gunnar Vilhjálmsson",
-      "autoplay": false,
+      "autoplay": true,
       "images": [
         {
           "file": "media/lhi-typeface-1.webp",
@@ -135,6 +138,7 @@
       "file": "media/lhi-cube-motion-3.mp4",
       "description": "Three animated versions of the logo over images",
       "controls": false,
+      "sound": false,
       "_block": "clip"
     },
     {
