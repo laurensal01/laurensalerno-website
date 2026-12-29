@@ -128,7 +128,7 @@ button.card-head { cursor: pointer; }
 
 /* Hover only on cards that open, and only with a mouse */
 @media (hover: hover) {
-  .project:not(.is-open) .card:has(button.card-head:hover) { border-color: var(--accent); }
+  .project:not(.is-open) .card:has(button.card-head:hover) { border-color: var(--accent); color: var(--accent); }
 }
 
 /* The description. Its row grows from nothing (0fr) to full height (1fr). */
