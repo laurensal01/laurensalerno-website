@@ -39,6 +39,9 @@ jobs:
           restore-keys: media-
       - name: Build the site
         run: node build.mjs
+        env:
+          PP_FONT_1: ${{ secrets.PP_FONT_1 }}
+          PP_FONT_2: ${{ secrets.PP_FONT_2 }}
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
