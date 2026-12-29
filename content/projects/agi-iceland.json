@@ -21,12 +21,14 @@
       "file": "media/agi-logos-motion.mp4",
       "description": "The AGI Open triangle and circle marks animating",
       "controls": false,
+      "sound": false,
       "_block": "clip"
     },
     {
       "file": "media/agi-logo-system-motion.mp4",
       "description": "The AGI Iceland logo changing shape and proportion",
       "controls": true,
+      "sound": false,
       "_block": "clip"
     },
     {
@@ -73,7 +75,7 @@
     },
     {
       "label": "AGI Iceland, the event",
-      "autoplay": false,
+      "autoplay": true,
       "images": [
         {
           "file": "media/agi-event-audience.webp",
