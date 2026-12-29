@@ -25,7 +25,7 @@
     {
       "file": "media/agi-logo-system-motion.mp4",
       "description": "The AGI Iceland logo changing shape and proportion",
-      "controls": false,
+      "controls": true,
       "_block": "clip"
     },
     {
@@ -116,7 +116,7 @@
     {
       "file": "media/agi-takk-motion.mp4",
       "description": "A phone showing the closing thank-you post, with puffins flying past",
-      "controls": false,
+      "controls": true,
       "_block": "clip"
     }
   ]
