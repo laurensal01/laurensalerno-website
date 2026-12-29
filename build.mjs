@@ -163,7 +163,7 @@ async function clipHtml(item, file, layout, pad, title, where) {
   });
   const ratio = layout === HALF ? ` style="--ratio: ${(info.width / info.height).toFixed(4)}"` : "";
   return `${pad}<video src="${video}" poster="${poster}"
-${pad}       width="${info.width}" height="${info.height}" preload="none" playsinline${sound ? " data-sound controls" : ` muted loop${item.controls ? " controls" : ""}`}${ratio}
+${pad}       width="${info.width}" height="${info.height}" preload="none" muted loop playsinline${sound ? " data-sound" : ""}${sound || item.controls ? " controls" : ""}${ratio}
 ${pad}       aria-label="${escape(clean(item.description) || title)}"></video>`;
 }
 

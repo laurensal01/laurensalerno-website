@@ -135,24 +135,31 @@ aboutLink.addEventListener("click", (event) => {
 });
 
 // Clips play only while they are on screen. Click one to pause or resume it.
-// Clips with sound wait for the visitor to press play.
+// Every clip starts muted. Ones with sound can be turned up with their own controls.
 // Visitors who ask for less motion get still frames with play buttons instead.
 const clips = document.querySelectorAll(".images video");
 const watcher = new IntersectionObserver((entries) => {
   entries.forEach(({ target: clip, isIntersecting }) => {
-    if (!isIntersecting) clip.pause();
-    else if (!calm.matches && !clip.dataset.paused && !("sound" in clip.dataset)) clip.play().catch(() => {});
+    clip.onScreen = isIntersecting;
+    if (!isIntersecting) {
+      clip.pause();
+      clip.muted = true; // so it never comes back with sound by surprise
+    } else if (!calm.matches && !clip.dataset.paused) clip.play().catch(() => {});
   });
 }, { threshold: 0.2 });
 clips.forEach((clip) => {
   watcher.observe(clip);
   if ("sound" in clip.dataset) {
-    clip.addEventListener("play", () => { // only one clip is heard at a time
-      clips.forEach((other) => { if (other !== clip && "sound" in other.dataset) other.pause(); });
+    clip.addEventListener("volumechange", () => { // only one clip is heard at a time
+      if (!clip.muted) clips.forEach((other) => { if (other !== clip) other.muted = true; });
     });
   }
   if (calm.matches) clip.controls = true;
-  if (clip.controls) return; // its own buttons handle clicks
+  if (clip.controls) { // its own buttons handle clicks; a clip paused by hand stays paused
+    clip.addEventListener("pause", () => { if (clip.onScreen && !document.hidden) clip.dataset.paused = "yes"; });
+    clip.addEventListener("play", () => { delete clip.dataset.paused; });
+    return;
+  }
   clip.addEventListener("click", () => {
     if (clip.paused) {
       delete clip.dataset.paused;

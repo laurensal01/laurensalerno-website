@@ -19,7 +19,7 @@ After adding a project, add it to **Project order** too. Until you do, it sits a
 sizes for phones are made for you. Images and clips in 16:9 always fill the whole column.
 
 **Clips:** MP4 or MOV, up to 20 MB. Large ones are compressed. Sound is removed unless you
-turn on **Sound** for that clip; it then starts when a visitor presses play. For a file
+turn on **Sound** for that clip; it still starts muted, and visitors turn the volume on in the controls. For a file
 over 20 MB, export it smaller first.
 
 ## If a change doesn't show up

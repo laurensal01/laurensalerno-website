@@ -76,7 +76,7 @@ components:
             label: Sound
             type: boolean
             default: false
-            description: Keeps the clip's sound. It then waits for visitors to press play, and always shows the controls.
+            description: Keeps the clip's sound. It still starts muted, and visitors turn the volume on in the controls.
           - name: cover
             label: Cover frame (seconds)
             type: number
