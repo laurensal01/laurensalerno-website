@@ -27,6 +27,11 @@
       "_block": "image"
     },
     {
+      "file": "media/adobe-express-kw-amma-gp-logousage-01.mp4",
+      "controls": true,
+      "_block": "clip"
+    },
+    {
       "left": {
         "file": "media/kw-amma-gp-website-12-1.png"
       },
@@ -38,6 +43,11 @@
     {
       "file": "media/kw-amma-gp-website-10.png",
       "_block": "image"
+    },
+    {
+      "file": "media/adobe-express-kw-amma-gp-socialmedia-01.mp4",
+      "controls": false,
+      "_block": "clip"
     },
     {
       "left": {
@@ -73,6 +83,11 @@
     {
       "file": "media/kw-amma-gp-website-12.png",
       "_block": "image"
+    },
+    {
+      "file": "media/adobe-express-kw-amma-gp-website-signpainting.mp4",
+      "controls": true,
+      "_block": "clip"
     },
     {
       "file": "media/kw-amma-gp-website-14.png",
