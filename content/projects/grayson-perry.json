@@ -46,7 +46,7 @@
     },
     {
       "file": "media/adobe-express-kw-amma-gp-socialmedia-01.mp4",
-      "controls": false,
+      "controls": true,
       "_block": "clip"
     },
     {
