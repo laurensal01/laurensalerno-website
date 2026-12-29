@@ -13,7 +13,7 @@
     {
       "file": "media/agi-intro-motion.mp4",
       "description": "Film introducing the AGI Iceland identity over a glacier lagoon",
-      "controls": false,
+      "controls": true,
       "_block": "clip"
     },
     {
