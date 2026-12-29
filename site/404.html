@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found – Lauren Salerno</title>
+  <script>
+    // Sends links from the old website to the matching project on this one.
+    const moved = {
+      "never-forget": "#never-forget",
+      "contact-form": "#about",
+      "agi-iceland-2026": "#agi-iceland",
+      "charles-ray-eames-foundation": "#eames-foundation",
+      "rvk-brewing-co-": "#reykjavik-brewing",
+      "peace-justice": "#peace-and-justice",
+      "calder-gardens": "#calder-gardens",
+      "home": "", "shift": "", "jfk-terminal-1": "", "skatebook": "",
+    };
+    const home = location.hostname.endsWith(".github.io") ? "/laurensalerno-website/" : "/";
+    const page = location.pathname.split("/").filter(Boolean).pop() || "";
+    if (page.toLowerCase() in moved) location.replace(home + moved[page.toLowerCase()]);
+  </script>
+  <style>
+    body { margin: 0; padding: 24px; background: #000; color: #fff; font: 20px/1.475 Arial, sans-serif; }
+    a { color: inherit; }
+  </style>
+</head>
+<body>
+  <p>This page doesn't exist. <a id="home" href="/">Go to laurensalerno</a></p>
+  <script>document.getElementById("home").href = home;</script>
+</body>
+</html>

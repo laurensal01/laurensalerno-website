@@ -14,6 +14,7 @@
       "file": "media/agi-intro-motion.mp4",
       "description": "Film introducing the AGI Iceland identity over a glacier lagoon",
       "controls": true,
+      "sound": true,
       "_block": "clip"
     },
     {
@@ -117,6 +118,7 @@
       "file": "media/agi-takk-motion.mp4",
       "description": "A phone showing the closing thank-you post, with puffins flying past",
       "controls": true,
+      "sound": true,
       "_block": "clip"
     }
   ]

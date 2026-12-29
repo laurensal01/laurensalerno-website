@@ -72,6 +72,11 @@ components:
             type: boolean
             default: false
             description: For longer films. Short loops look better without them.
+          - name: sound
+            label: Sound
+            type: boolean
+            default: false
+            description: Keeps the clip's sound. It then waits for visitors to press play, and always shows the controls.
           - name: cover
             label: Cover frame (seconds)
             type: number

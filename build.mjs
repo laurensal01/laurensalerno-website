@@ -100,13 +100,15 @@ function clipInfo(file, where) {
     let height = video.height;
     const turned = video.side_data_list?.some((side) => Math.abs(side.rotation ?? 0) === 90);
     if (turned) [width, height] = [height, width];
+    const audio = data.streams.find((stream) => stream.codec_type === "audio");
     const info = {
       width, height, turned,
+      hasSound: Boolean(audio),
       seconds: Number(data.format.duration) || 0,
       // Already small enough for the web? Then it is used exactly as it is.
       ready: extension(file) === ".mp4" && video.codec_name === "h264" && video.pix_fmt === "yuv420p" &&
         video.width <= 1920 && !turned && Number(data.format.bit_rate) < 6_000_000 &&
-        !data.streams.some((stream) => stream.codec_type === "audio"),
+        (!audio || audio.codec_name === "aac"),
     };
     probed.set(file, info);
     return info;
@@ -138,10 +140,13 @@ ${pad}     alt="${escape(clean(item.description) || title)}">`;
 async function clipHtml(item, file, layout, pad, title, where) {
   const info = clipInfo(file, where);
   const name = outputName(file);
-  const video = await produce(`${name}.mp4`, `${hash(file)}-clip`, (to) => {
-    if (info.ready) return fs.copyFileSync(file, to);
+  // Sound is kept only when it's switched on in the editor and the file has some.
+  const sound = Boolean(item.sound && info.hasSound);
+  if (item.sound && !info.hasSound) console.log(`${where}: "${file}" has no sound in it, so it plays silently.`);
+  const video = await produce(`${name}${sound ? "-sound" : ""}.mp4`, `${hash(file)}-${sound ? "sound" : "clip"}`, (to) => {
+    if (info.ready && sound === info.hasSound) return fs.copyFileSync(file, to);
     console.log(`Compressing ${file}`);
-    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", file, "-an",
+    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", file, ...(sound ? ["-c:a", "aac", "-b:a", "160k", "-ac", "2"] : ["-an"]),
       "-vf", "scale='min(1920,iw*sar)':-2,setsar=1", "-fpsmax", "30",
       "-c:v", "libx264", "-preset", "medium", "-crf", "26", "-maxrate", "4M", "-bufsize", "8M",
       "-pix_fmt", "yuv420p", "-movflags", "+faststart", to]);
@@ -158,7 +163,7 @@ async function clipHtml(item, file, layout, pad, title, where) {
   });
   const ratio = layout === HALF ? ` style="--ratio: ${(info.width / info.height).toFixed(4)}"` : "";
   return `${pad}<video src="${video}" poster="${poster}"
-${pad}       width="${info.width}" height="${info.height}" preload="none" muted loop playsinline${item.controls ? " controls" : ""}${ratio}
+${pad}       width="${info.width}" height="${info.height}" preload="none" playsinline${sound ? " data-sound controls" : ` muted loop${item.controls ? " controls" : ""}`}${ratio}
 ${pad}       aria-label="${escape(clean(item.description) || title)}"></video>`;
 }
 

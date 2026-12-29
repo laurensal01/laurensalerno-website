@@ -135,16 +135,22 @@ aboutLink.addEventListener("click", (event) => {
 });
 
 // Clips play only while they are on screen. Click one to pause or resume it.
+// Clips with sound wait for the visitor to press play.
 // Visitors who ask for less motion get still frames with play buttons instead.
 const clips = document.querySelectorAll(".images video");
 const watcher = new IntersectionObserver((entries) => {
   entries.forEach(({ target: clip, isIntersecting }) => {
     if (!isIntersecting) clip.pause();
-    else if (!calm.matches && !clip.dataset.paused) clip.play().catch(() => {});
+    else if (!calm.matches && !clip.dataset.paused && !("sound" in clip.dataset)) clip.play().catch(() => {});
   });
 }, { threshold: 0.2 });
 clips.forEach((clip) => {
   watcher.observe(clip);
+  if ("sound" in clip.dataset) {
+    clip.addEventListener("play", () => { // only one clip is heard at a time
+      clips.forEach((other) => { if (other !== clip && "sound" in other.dataset) other.pause(); });
+    });
+  }
   if (calm.matches) clip.controls = true;
   if (clip.controls) return; // its own buttons handle clicks
   clip.addEventListener("click", () => {
