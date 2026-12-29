@@ -6,51 +6,54 @@
   "credit": "Co-designed during my employment at karlssonwilker, New York, under the direction of Jan Wilker and Hjalti Karlsson.",
   "media": [
     {
-      "_block": "clip",
       "file": "media/eames-wordmark-motion.mp4",
       "description": "The foundation’s wordmark animating through its footnotes",
-      "controls": false
+      "controls": false,
+      "sound": false,
+      "_block": "clip"
     },
     {
-      "_block": "clip",
       "file": "media/eames-icons-motion.mp4",
       "description": "Colored footnote symbols moving over a photograph of the Eames House interior",
-      "controls": false
+      "controls": false,
+      "sound": false,
+      "_block": "clip"
     },
     {
-      "_block": "clip",
       "file": "media/eames-footnotes-motion.mp4",
       "description": "Footnote text forming changing shapes around the wordmark",
-      "controls": false
+      "controls": false,
+      "sound": false,
+      "_block": "clip"
     },
     {
-      "_block": "image",
       "file": "media/eames-01.webp",
-      "description": "Fifteen variations of the Charles & Ray Eames Foundation wordmark, each combined with footnote-style text in a different shape"
+      "description": "Fifteen variations of the Charles & Ray Eames Foundation wordmark, each combined with footnote-style text in a different shape",
+      "_block": "image"
     },
     {
-      "_block": "image",
       "file": "media/eames-02.webp",
-      "description": "Eighteen more wordmark variations, with text set in spirals, grids, circles and diagonals"
+      "description": "Eighteen more wordmark variations, with text set in spirals, grids, circles and diagonals",
+      "_block": "image"
     },
     {
-      "_block": "clip",
       "file": "media/eames-folding-card-motion.mp4",
       "description": "A hand unfolding an accordion business card",
-      "controls": false
+      "controls": false,
+      "sound": false,
+      "_block": "clip"
     },
     {
-      "_block": "image",
       "file": "media/eames-03.webp",
-      "description": "A hand holding a white business card printed with the Charles & Ray Eames Foundation wordmark"
+      "description": "A hand holding a white business card printed with the Charles & Ray Eames Foundation wordmark",
+      "_block": "image"
     },
     {
-      "_block": "image",
       "file": "media/eames-folding-card.webp",
-      "description": "The accordion business card fully unfolded, with photographs and text on each panel"
+      "description": "The accordion business card fully unfolded, with photographs and text on each panel",
+      "_block": "image"
     },
     {
-      "_block": "pair",
       "left": {
         "file": "media/eames-tshirt.webp",
         "description": "White T-shirt with the wordmark crossed by a column of footnote text"
@@ -58,12 +61,12 @@
       "right": {
         "file": "media/eames-charles-ray.webp",
         "description": "Black-and-white photograph of Charles and Ray Eames with a red triangle and pink cross over it"
-      }
+      },
+      "_block": "pair"
     },
     {
-      "_block": "slideshow",
       "label": "The foundation’s book",
-      "autoplay": false,
+      "autoplay": true,
       "images": [
         {
           "file": "media/eames-book-cover.webp",
@@ -89,20 +92,21 @@
           "file": "media/eames-book-back.webp",
           "description": "Back cover of the book, with footnote text radiating from the center"
         }
-      ]
+      ],
+      "_block": "slideshow"
     },
     {
-      "_block": "clip",
       "file": "media/eames-totes-motion.mp4",
       "description": "Tote bags cycling through versions of the wordmark",
-      "controls": false
+      "controls": false,
+      "sound": false,
+      "_block": "clip"
     },
     {
-      "_block": "heading",
-      "text": "Additional Explorations"
+      "text": "Additional Explorations",
+      "_block": "heading"
     },
     {
-      "_block": "slideshow",
       "label": "Additional explorations",
       "autoplay": true,
       "images": [
@@ -134,7 +138,8 @@
           "file": "media/eames-explorations-7.webp",
           "description": "A tighter version of the lines linking the name to its footnotes"
         }
-      ]
+      ],
+      "_block": "slideshow"
     }
   ]
 }
