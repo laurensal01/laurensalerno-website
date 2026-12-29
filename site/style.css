@@ -30,17 +30,9 @@
 
 /* ==========================================================
    2. FONTS
-   PP Fragment Sans is listed first in "body" below. To use it:
-   put your licensed web font at fonts/PPFragment-SansRegular.woff2
-   and remove the comment marks around the next block.
+   The site uses PP Fragment Sans. It is licensed, so build.mjs adds it
+   from GitHub's private secrets. Schibsted Grotesk is the backup.
    ========================================================== */
-/*
-@font-face {
-  font-family: "PP Fragment Sans";
-  src: url("fonts/PPFragment-SansRegular.woff2") format("woff2");
-  font-display: swap;
-}
-*/
 @font-face {
   font-family: "Schibsted Grotesk";
   src: url("fonts/schibsted-grotesk.woff2") format("woff2");

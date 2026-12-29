@@ -47,8 +47,9 @@ the changes made in Pages CMS.
 To see the site on your own computer, install Node.js and ffmpeg, run `npm install` once, then
 `npm run build`, and open `dist/index.html`.
 
-## Use PP Fragment Sans
+## The font
 
-The site shows Schibsted Grotesk, a free lookalike. Once you have a web licence, follow the note in
-section 2 of `site/style.css`. Files in a public repository can be downloaded by anyone, so check
-that your licence allows it.
+The site uses PP Fragment Sans, with permission from Pangram Pangram for this portfolio. Never add the
+font file to this repository, because anyone could download it here. It is stored in two private
+GitHub secrets, `PP_FONT_1` and `PP_FONT_2` (**Settings > Secrets and variables > Actions**), and
+`build.mjs` puts it into the finished site. Without them, the site uses Schibsted Grotesk.

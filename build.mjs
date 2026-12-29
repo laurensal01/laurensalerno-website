@@ -340,6 +340,26 @@ const order = [...new Set([...listed, ...projects.keys()])].filter((id) => !proj
 const tiles = [];
 for (const id of order) tiles.push(await projectHtml(id, projects.get(id)));
 
+// PP Fragment Sans is licensed, so it isn't stored in this public repository.
+// It comes from two private GitHub secrets (see README.md). Without them the
+// site uses Schibsted Grotesk.
+function licensedFont() {
+  const text = [process.env.PP_FONT_1, process.env.PP_FONT_2].map(clean);
+  if (text.every((part) => !part)) {
+    console.log("PP Fragment Sans isn't set up, so the site uses Schibsted Grotesk.");
+    return "";
+  }
+  const font = Buffer.from(text.join(""), "base64");
+  const complete = font.length > 48 && font.toString("latin1", 0, 4) === "wOF2" && font.readUInt32BE(8) === font.length;
+  if (!complete) stop("Font", "PP_FONT_1 and PP_FONT_2 don't fit together. Paste both parts into GitHub's secrets again.");
+  const name = `fonts/pp-fragment-sans-${createHash("sha256").update(font).digest("hex").slice(0, 8)}.woff2`;
+  fs.writeFileSync(path.join(OUT, name), font);
+  console.log("Using PP Fragment Sans.");
+  return `
+  <link rel="preload" href="${name}" as="font" type="font/woff2" crossorigin>
+  <style>@font-face { font-family: "PP Fragment Sans"; src: url("${name}") format("woff2"); font-display: swap; }</style>`;
+}
+
 // The code on the end makes browsers fetch a file again only when it changes.
 const asset = (file) => `${file}?v=${hash(`site/${file}`).slice(0, 8)}`;
 
@@ -350,7 +370,7 @@ fs.writeFileSync(`${OUT}/index.html`, `<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escape(site.title)}</title>
   <meta name="description" content="${escape(site.description)}">
-  <link rel="icon" href="images/flower.svg" type="image/svg+xml">
+  <link rel="icon" href="images/flower.svg" type="image/svg+xml">${licensedFont()}
   <link rel="stylesheet" href="${asset("style.css")}">
   <script src="${asset("script.js")}" defer></script>
   <script src="${asset("trail.js")}" defer></script>
