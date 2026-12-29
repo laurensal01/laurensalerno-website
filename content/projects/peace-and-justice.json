@@ -1,0 +1,56 @@
+{
+  "title": "Peace & Justice",
+  "category": "Packaging Design",
+  "hidden": false,
+  "text": "Album artwork and packaging for John Hollenbeck’s *Peace & Justice*, a collection of arrangements bringing together music and cultural references from Ukraine and beyond. The design builds a visual language from symbols found throughout the music, arranging typography, imagery, and multilingual text into dense, rhythmic compositions that extend across the cover, disc, liner notes, and packaging.",
+  "credit": "Co-designed during my employment at karlssonwilker, New York, under the direction of Jan Wilker and Hjalti Karlsson.",
+  "media": [
+    {
+      "_block": "clip",
+      "file": "media/peace-full-motion.mp4",
+      "description": "The disc, sleeve and booklet turning against changing colored light",
+      "controls": false
+    },
+    {
+      "_block": "image",
+      "file": "media/peace-cover-and-disc.webp",
+      "description": "The album cover with its disc and booklet sliding out"
+    },
+    {
+      "_block": "pair",
+      "left": {
+        "file": "media/peace-disc-motion.mp4",
+        "description": "The disc spinning, its printed symbols moving in rings"
+      },
+      "right": {
+        "file": "media/peace-liner-detail.webp",
+        "description": "Close-up of the liner notes in English and Ukrainian"
+      }
+    },
+    {
+      "_block": "image",
+      "file": "media/peace-inside.webp",
+      "description": "The inside of the sleeve, black with the album credits"
+    },
+    {
+      "_block": "image",
+      "file": "media/peace-disc.webp",
+      "description": "The disc, printed with rings of small symbols"
+    },
+    {
+      "_block": "image",
+      "file": "media/peace-liner-notes.webp",
+      "description": "Both sides of the liner notes"
+    },
+    {
+      "_block": "image",
+      "file": "media/peace-front-and-back.webp",
+      "description": "Back cover with the track list beside the front cover"
+    },
+    {
+      "_block": "image",
+      "file": "media/peace-package.webp",
+      "description": "The open sleeve standing beside the disc and booklet"
+    }
+  ]
+}

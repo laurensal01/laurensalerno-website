@@ -1,0 +1,73 @@
+{
+  "id": "never-forget",
+  "title": "Never Forget",
+  "category": "Editorial",
+  "hidden": false,
+  "text": "Born in the aftermath of 9/11, this over 200-page book—bound in metal covers—offers a deeply personal account of my family’s story, reflecting on the loss of my aunt and the sudden, near loss of my uncle.\n\nThis project was the recipient of “TDC Young Guns Excellence in Publication and Communication Design 2024”",
+  "credit": "Personal Exploration: Non-Commercial",
+  "media": [
+    {
+      "_block": "clip",
+      "file": "media/never-forget-video.mp4",
+      "description": "Silent video paging through the book",
+      "controls": true,
+      "cover": 9
+    },
+    {
+      "_block": "image",
+      "file": "media/never-forget-01.webp",
+      "description": "The metal-covered book resting on the 9/11 Memorial, beside the engraved name Nancy T. Mauro"
+    },
+    {
+      "_block": "image",
+      "file": "media/never-forget-02.webp",
+      "description": "Close-up of the brushed metal cover, engraved with the words “Never Forget”, and its binding"
+    },
+    {
+      "_block": "image",
+      "file": "media/never-forget-03.webp",
+      "description": "A spread with a letter from Donald G. Mauro about his wife Nancy’s wedding band, beside a photograph of a hand wearing a ring"
+    },
+    {
+      "_block": "slideshow",
+      "label": "Spreads from the book",
+      "autoplay": false,
+      "images": [
+        {
+          "file": "media/never-forget-04.webp",
+          "description": "A spread of family photographs and fragments of conversation"
+        },
+        {
+          "file": "media/never-forget-05.webp",
+          "description": "A spread with a Newsday profile of Nancy T. Mauro, printed sideways with her portrait"
+        },
+        {
+          "file": "media/never-forget-06.webp",
+          "description": "A spread layering lines from official letters over one another"
+        },
+        {
+          "file": "media/never-forget-07.webp",
+          "description": "A spread where scattered letters fall down the page and gather at the bottom"
+        },
+        {
+          "file": "media/never-forget-08.webp",
+          "description": "A spread with a childhood photograph overlaid with a grid of cropped faces"
+        },
+        {
+          "file": "media/never-forget-09.webp",
+          "description": "A spread of sparse text that begins “I like to think about what life would be like”"
+        }
+      ]
+    },
+    {
+      "_block": "image",
+      "file": "media/never-forget-10.webp",
+      "description": "The book open on the memorial to a collage of a face and water, above the name Nancy T. Mauro"
+    },
+    {
+      "_block": "image",
+      "file": "media/never-forget-11.webp",
+      "description": "The book on the memorial with purple flowers on either side and the Oculus behind it"
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+# The forms shown in Pages CMS (https://app.pagescms.org).
+# Changing this file changes the editor, not the website.
+
+media:
+  - name: media
+    label: Images and clips
+    input: media
+    output: media
+    rename: safe
+    maxsize: 20MB
+    extensions: [jpg, jpeg, png, webp, avif, mp4, mov, m4v, webm]
+
+components:
+  photo:
+    label: Image
+    type: object
+    fields:
+      - name: file
+        label: Image
+        type: image
+        required: true
+        options: { extensions: [jpg, jpeg, png, webp, avif] }
+      - name: description
+        label: Description
+        type: string
+        description: One short sentence for screen readers and search engines. It isn't shown on the page.
+  photo-or-clip:
+    label: Image or clip
+    type: object
+    fields:
+      - name: file
+        label: Image or clip
+        type: file
+        required: true
+      - name: description
+        label: Description
+        type: string
+        description: One short sentence for screen readers and search engines. It isn't shown on the page.
+  gallery:
+    label: Images and clips
+    description: Everything in the right-hand column, from top to bottom. Drag to reorder.
+    type: block
+    list:
+      collapsible: { collapsed: true, summary: "{index}. {description}{label}{text}{left.description}" }
+    blocks:
+      - name: image
+        label: Image (full width)
+        fields:
+          - name: file
+            label: Image
+            type: image
+            required: true
+            options: { extensions: [jpg, jpeg, png, webp, avif] }
+          - name: description
+            label: Description
+            type: string
+            description: One short sentence for screen readers and search engines. It isn't shown on the page.
+      - name: clip
+        label: Clip (full width)
+        fields:
+          - name: file
+            label: Clip
+            type: file
+            required: true
+            options: { extensions: [mp4, mov, m4v, webm] }
+          - name: description
+            label: Description
+            type: string
+            description: One short sentence for screen readers. It isn't shown on the page.
+          - name: controls
+            label: Show play controls
+            type: boolean
+            default: false
+            description: For longer films. Short loops look better without them.
+          - name: cover
+            label: Cover frame (seconds)
+            type: number
+            description: Optional. Which second of the clip to show before it plays.
+      - name: pair
+        label: Side by side (two upright images)
+        fields:
+          - name: left
+            label: Left
+            component: photo-or-clip
+          - name: right
+            label: Right
+            component: photo-or-clip
+      - name: slideshow
+        label: Slideshow
+        fields:
+          - name: label
+            label: Slideshow name
+            type: string
+            description: For screen readers. It isn't shown on the page.
+          - name: autoplay
+            label: Advance by itself
+            type: boolean
+            default: false
+          - name: images
+            label: Slides
+            component: photo
+            list:
+              collapsible: { collapsed: true, summary: "{index}. {description}" }
+      - name: heading
+        label: Heading
+        fields:
+          - name: text
+            label: Heading
+            type: string
+
+content:
+  - name: order
+    label: Project order
+    icon: list
+    type: file
+    path: content/order.json
+    description: Drag to rearrange your homepage. A project that isn't in this list appears at the end.
+    fields:
+      - name: projects
+        label: Projects
+        type: reference
+        list: true
+        options:
+          collection: projects
+          value: "{basename}"
+          label: "{fields.title}"
+          search: fields.title
+
+  - name: projects
+    label: Projects
+    icon: folder
+    type: collection
+    path: content/projects
+    format: json
+    filename: "{primary}.json"
+    subfolders: false
+    view:
+      primary: title
+      fields: [title, category, hidden]
+      sort: [title]
+    fields:
+      - name: title
+        label: Title
+        type: text
+        required: true
+        description: Press Enter if you want to choose where a long title breaks.
+      - name: category
+        label: Category
+        type: string
+        description: For example, Brand identity, Signage and Wayfinding
+      - name: hidden
+        label: Hide this project
+        type: boolean
+        default: false
+      - name: text
+        label: Description
+        type: text
+        description: Leave a blank line between paragraphs. Put *stars* around words for italics.
+      - name: credit
+        label: Credit line (small text)
+        type: text
+      - name: media
+        component: gallery
+
+  - name: flower
+    label: Flower project
+    icon: flower
+    type: file
+    path: content/flower-project.json
+    description: The project that opens from the purple flower. Its images stay out of the cursor trail.
+    fields:
+      - name: id
+        type: string
+        hidden: true
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: category
+        label: Category
+        type: string
+      - name: hidden
+        label: Hide the flower
+        type: boolean
+        default: false
+      - name: text
+        label: Description
+        type: text
+        description: Leave a blank line between paragraphs.
+      - name: credit
+        label: Credit line (small text)
+        type: text
+      - name: media
+        component: gallery
+
+  - name: about
+    label: About
+    icon: user
+    type: file
+    path: content/about.json
+    fields:
+      - name: bio
+        label: Bio
+        type: text
+      - name: awards
+        label: Awards and recognition
+        type: text
+        list: true
+      - name: job
+        label: Job title
+        type: string
+      - name: company
+        label: Company
+        type: string
+      - name: company_url
+        label: Company website
+        type: string
+      - name: location
+        label: Location
+        type: string
+      - name: email
+        label: Email address
+        type: string
+      - name: links
+        label: Other links
+        type: object
+        list:
+          collapsible: { summary: "{label}" }
+        fields:
+          - name: label
+            label: Name
+            type: string
+          - name: url
+            label: Address
+            type: string
+            description: The full address, starting with https://
+
+  - name: site
+    label: Site details
+    icon: settings
+    type: file
+    path: content/site.json
+    fields:
+      - name: title
+        label: Site title
+        type: string
+        description: Shown in the browser tab and in search results.
+      - name: description
+        label: Search description
+        type: text
+        description: The short text under your name in search results.
+      - name: footer
+        label: Footer
+        type: string

@@ -1,0 +1,131 @@
+{
+  "title": "Calder Gardens",
+  "category": "Signage & Motion Design",
+  "hidden": false,
+  "text": "Identity, motion, and environmental design developed for Calder Gardens, including animated logo treatments, digital advertising, signage, and wayfinding. The work extends the identity’s visual language across motion and the physical environment, creating a cohesive system from screen to space.\n\nCalder Gardens is a new cultural institution dedicated to Alexander Calder (1898–1976), bringing together architecture by Herzog & de Meuron, a naturalistic, all-season garden by Piet Oudolf, and visual branding by Karlssonwilker. The result is a seamless transition from the energy of the city into a quiet, contemplative environment where art, nature, and space intersect.",
+  "credit": "Co-designed during my employment at karlssonwilker, New York, under the direction of Jan Wilker and Hjalti Karlsson.",
+  "media": [
+    {
+      "_block": "image",
+      "file": "media/calder-aerial.webp",
+      "description": "Calder Gardens from above, with the Philadelphia skyline behind it"
+    },
+    {
+      "_block": "image",
+      "file": "media/calder-entrance-sign.webp",
+      "description": "Black entrance sign with the Calder Gardens logo cut out of it"
+    },
+    {
+      "_block": "image",
+      "file": "media/calder-logo.webp",
+      "description": "The Calder Gardens logo in black on white"
+    },
+    {
+      "_block": "clip",
+      "file": "media/calder-kiosk-motion.mp4",
+      "description": "A street advertising screen showing an animated Calder mobile",
+      "controls": false
+    },
+    {
+      "_block": "image",
+      "file": "media/calder-billboard.webp",
+      "description": "Billboard on a red brick building showing a Calder mobile and the logo"
+    },
+    {
+      "_block": "image",
+      "file": "media/calder-paper-bag.webp",
+      "description": "Paper bag with the logo on a terrazzo floor"
+    },
+    {
+      "_block": "image",
+      "file": "media/calder-gallery.webp",
+      "description": "Visitors in a gallery with a hanging mobile and a red Calder sculpture"
+    },
+    {
+      "_block": "image",
+      "file": "media/calder-gallery-sign.webp",
+      "description": "Small gallery lettering on a wood-textured concrete wall above a bench"
+    },
+    {
+      "_block": "image",
+      "file": "media/calder-lobby-sign.webp",
+      "description": "Dimensional metal letters reading Honickman Family Lobby on a wooden wall"
+    },
+    {
+      "_block": "image",
+      "file": "media/calder-gift-box.webp",
+      "description": "Small white box with a debossed mark"
+    },
+    {
+      "_block": "image",
+      "file": "media/calder-hangtag.webp",
+      "description": "Long paper hangtag with the logo at its base"
+    },
+    {
+      "_block": "image",
+      "file": "media/calder-letterhead.webp",
+      "description": "Folded letterhead with the logo in the corner"
+    },
+    {
+      "_block": "image",
+      "file": "media/calder-business-cards.webp",
+      "description": "Two business cards with the logo embossed into the paper"
+    },
+    {
+      "_block": "image",
+      "file": "media/calder-mugs.webp",
+      "description": "Two white mugs, one with a mobile and one with the logo"
+    },
+    {
+      "_block": "pair",
+      "left": {
+        "file": "media/calder-tshirt-1.webp",
+        "description": "White T-shirt with a black Calder form"
+      },
+      "right": {
+        "file": "media/calder-tshirt-2.webp",
+        "description": "White T-shirt with a red Calder mobile"
+      }
+    },
+    {
+      "_block": "pair",
+      "left": {
+        "file": "media/calder-mobile-site.webp",
+        "description": "The Calder Gardens website on a phone"
+      },
+      "right": {
+        "file": "media/calder-program-poster.webp",
+        "description": "Pink program poster with a floral still life"
+      }
+    },
+    {
+      "_block": "clip",
+      "file": "media/calder-pano-motion.mp4",
+      "description": "View across the gardens toward the building and skyline",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/calder-logo-motion.mp4",
+      "description": "The Calder Gardens logo animating as light moves across it",
+      "controls": false
+    },
+    {
+      "_block": "image",
+      "file": "media/calder-dusk.webp",
+      "description": "The building lit from within at dusk"
+    },
+    {
+      "_block": "clip",
+      "file": "media/calder-logo-process-motion.mp4",
+      "description": "A study of the logo forming from different directions",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/calder-book-motion.mp4",
+      "description": "A rotating copy of the book Finding an Identity for Calder Gardens",
+      "controls": false
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+/* ==========================================================
+   1. SETTINGS: change colours, sizes and spacing here
+   ========================================================== */
+:root {
+  --background: #000;
+  --text: #fff;
+  --accent: #00ff22;        /* green labels, hover and focus */
+  --card-border: #d9d9d9;
+
+  --size-heading: 36px;     /* laurensalerno / about */
+  --size-title: 20px;       /* project titles, footer */
+  --size-body: 16px;        /* descriptions, about text */
+  --size-small: 15px;       /* project categories */
+  --size-credit: 10px;      /* credit lines */
+
+  --speed: 500ms;           /* how long a tile takes to open or close */
+  --ease: cubic-bezier(.4, 0, .2, 1);
+
+  --card-radius: 19px;
+  --card-gap: 14px;
+  --image-gap: 39px;
+  --header-height: 88px;    /* top bar on desktop */
+  --about-gap: 36px;        /* between sections of the about text */
+
+  /* clamp(smallest, scales with window, largest) */
+  --page-left: clamp(20px, 3.65vw, 63px);
+  --page-right: clamp(20px, 2.37vw, 41px);
+  --list-width: clamp(340px, 25.17vw, 435px);
+}
+
+/* ==========================================================
+   2. FONTS
+   PP Fragment Sans is listed first in "body" below. To use it:
+   put your licensed web font at fonts/PPFragment-SansRegular.woff2
+   and remove the comment marks around the next block.
+   ========================================================== */
+/*
+@font-face {
+  font-family: "PP Fragment Sans";
+  src: url("fonts/PPFragment-SansRegular.woff2") format("woff2");
+  font-display: swap;
+}
+*/
+@font-face {
+  font-family: "Schibsted Grotesk";
+  src: url("fonts/schibsted-grotesk.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+/* ==========================================================
+   3. BASICS
+   ========================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; font: inherit; }
+ul { list-style: none; }
+img, video { display: block; width: 100%; height: auto; }
+
+body {
+  overflow-anchor: none;    /* script.js handles this itself */
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  color: var(--text);
+  font-family: "PP Fragment Sans", "Schibsted Grotesk", Arial, sans-serif;
+  font-size: var(--size-body);
+  line-height: 1.475;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+a:hover { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* ==========================================================
+   4. HEADER AND FOOTER
+   ========================================================== */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: var(--background);
+  display: flex;
+  justify-content: space-between;
+  padding: 16px var(--page-right) 16px var(--page-left);
+  font-size: clamp(26px, 7vw, var(--size-heading));
+}
+.header a { text-decoration: none; }
+/* Lines the name up with the text inside the project tiles: 1px tile outline
+   + 18px padding, minus the sliver of space large letters have on their left. */
+.home-link { margin-left: calc(19px - .035em); }
+
+.footer {
+  margin-top: auto;
+  padding: 48px 20px 29px;
+  text-align: center;
+  font-size: var(--size-title);
+}
+
+/* ==========================================================
+   5. PROJECT CARDS
+   ========================================================== */
+.main { padding: 0 var(--page-right) 0 var(--page-left); }
+
+.card {
+  border: 1px solid var(--card-border);
+  border-radius: var(--card-radius);
+  margin-bottom: var(--card-gap);
+}
+.card-head {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 90px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: inherit;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+}
+button.card-head { cursor: pointer; }
+.card-title {
+  display: block;
+  font-size: var(--size-title);
+  line-height: 1.365;
+}
+.card-type {
+  display: block;
+  margin-top: 6px;
+  font-size: var(--size-small);
+}
+
+/* Hover only on cards that open, and only with a mouse */
+@media (hover: hover) {
+  .project:not(.is-open) .card:has(button.card-head:hover) { border-color: var(--accent); }
+}
+
+/* The description. Its row grows from nothing (0fr) to full height (1fr). */
+.card-text {
+  display: grid;
+  grid-template-rows: 0fr;
+  padding: 0 21px 0 18px;
+  opacity: 0;
+  visibility: hidden;
+}
+.card-text-inner { min-height: 0; overflow: hidden; }
+.card-text p:first-child { margin-top: 2px; }
+.card-text p:last-child { margin-bottom: 20px; }
+.card-text p + p { margin-top: 1.475em; }
+.card-text .credit { font-size: max(var(--size-credit), 12px); margin-top: 24px; }
+
+/* The open project: tile inverted, description visible */
+.project.is-open .card {
+  background: var(--text);
+  border-color: var(--text);
+  color: var(--background);
+}
+.project.is-open .card-text {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+}
+
+/* The flower opens the secret project. Its tile stays invisible until then. */
+.flower {
+  display: block;
+  width: 37px;
+  height: 44px;
+  margin: 47px 0 20px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.secret:not(.is-open) .card { border-color: transparent; }
+.secret-head { min-height: 90px; padding: 12px 0; }
+
+/* Closed projects hide their images */
+.project:not(.is-open) .images { display: none; }
+
+/* Motion. Skipped for visitors who ask for less of it, and on first load
+   (script.js adds "ready" once the page is showing). */
+@media (prefers-reduced-motion: no-preference) {
+  .ready .card {
+    transition: background-color var(--speed) var(--ease),
+                border-color var(--speed) var(--ease),
+                color var(--speed) var(--ease);
+  }
+  /* Closing: the text fades quickly while the tile shrinks */
+  .ready .card-text {
+    transition: grid-template-rows var(--speed) var(--ease),
+                opacity calc(var(--speed) * .4) ease-out,
+                visibility var(--speed);
+  }
+  /* Opening: the tile starts to grow, then the text fades in */
+  .ready .is-open .card-text {
+    transition: grid-template-rows var(--speed) var(--ease),
+                opacity var(--speed) ease-in calc(var(--speed) * .4),
+                visibility 0s;
+  }
+  .ready .is-open .images,
+  .ready.about-open .about { animation: fade-in calc(var(--speed) * 1.4) ease-out; }
+}
+@keyframes fade-in { from { opacity: 0; } }
+
+/* ==========================================================
+   6. PROJECT IMAGES
+   ========================================================== */
+.images { display: grid; gap: 14px; margin-bottom: 32px; }
+
+/* Two images side by side at equal height.
+   --ratio is each image's width divided by its height. */
+.pair { display: flex; gap: 14px; }
+.pair img, .pair video { flex: var(--ratio) 1 0; min-width: 0; }
+.images h3 { font-size: var(--size-title); }
+.images video { cursor: pointer; }
+.images img { cursor: zoom-in; }
+.images img:focus-visible { outline-offset: -4px; }
+
+/* Slideshow. One image shows at a time; script.js adds the arrows and counter.
+   Swiping and trackpad scrolling work without any script. */
+.slideshow { min-width: 0; }
+.slides {
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.slides::-webkit-scrollbar { display: none; }
+.slides > * { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; }
+.slide-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--size-body);
+}
+.slide-controls button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 26px;
+  text-align: left;
+  cursor: pointer;
+}
+.slide-controls button:last-child { text-align: right; }
+@media (hover: hover) { .slide-controls button:hover { color: var(--accent); } }
+
+/* Light box: one image filling the screen (script.js builds it) */
+.lightbox {
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--background);
+  color: var(--text);
+  overflow: hidden;
+}
+.lightbox-open { overflow: hidden; }
+.lightbox img { width: 100%; height: 100%; object-fit: contain; cursor: zoom-out; }
+.lightbox button, .lightbox-count {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  height: 44px;
+  background: #000;            /* keeps the controls readable over any image */
+  color: #fff;
+}
+.lightbox button {
+  width: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  font: inherit;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+.lightbox-close { top: 16px; right: 16px; }
+.lightbox-previous { bottom: 16px; left: 16px; }
+.lightbox-next { bottom: 16px; right: 16px; }
+.lightbox-count {
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0 16px;
+  border-radius: 22px;
+  white-space: nowrap;
+}
+@media (hover: hover) { .lightbox button:hover { color: var(--accent); } }
+@media (prefers-reduced-motion: no-preference) {
+  .lightbox[open] { animation: fade-in 250ms ease-out; }
+}
+
+/* ==========================================================
+   7. ABOUT: hidden until "about" is clicked
+   ========================================================== */
+body:not(.about-open) .about { display: none; }
+/* Stops the fixed top bar covering things the page scrolls to on phones */
+.project, .card, .flower, .about { scroll-margin-top: 84px; }
+.about { margin-top: 64px; }
+.about section { margin-top: var(--about-gap); }
+.about h3 { color: var(--accent); }
+.about p + h3, .about p + p { margin-top: 1.475em; }
+
+/* Cursor trail (trail.js). Sits above the page but never blocks clicks. */
+.trail {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  pointer-events: none;
+}
+
+/* ==========================================================
+   8. DESKTOP: list on the left, images or about on the right
+   ========================================================== */
+@media (min-width: 1000px) {
+  .header {
+    height: var(--header-height);
+    padding-top: 0;
+    padding-bottom: 0;
+    align-items: center;
+    flex-shrink: 0;
+  }
+  .header .about-link { margin-right: 28px; }
+
+  .main {
+    position: relative;
+    display: grid;
+    grid-template-columns: var(--list-width) minmax(0, 1fr);
+    /* one row per project (script.js counts them), then the flower */
+    grid-template-rows: repeat(var(--project-count, 7), auto) 1fr;
+    column-gap: 15px;
+  }
+  .project { display: contents; }
+  .card, .flower { grid-column: 1; }
+  .card { align-self: start; }
+  .card-text .credit { font-size: var(--size-credit); }
+
+  .images {
+    grid-column: 2;
+    grid-row: 1 / -1;
+    align-self: start;
+    gap: var(--image-gap);
+    margin-bottom: 0;
+  }
+  .pair { gap: var(--image-gap); }
+
+  .about {
+    position: fixed;
+    top: var(--header-height);
+    bottom: 0;
+    right: var(--page-right);
+    width: 315px;
+    margin-top: 0;
+    padding: 2px 17px 29px 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: none;
+  }
+  /* "about" moves over to become the heading of its text */
+  .about-open .about-link { width: 315px; margin-right: 0; }
+  /* On the home page the footer floats at the bottom centre, clear of the list */
+  .footer {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0 0 29px;
+  }
+
+  /* The top bar stays put. The project list, the images and the about
+     text each scroll on their own. */
+  body {
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+  }
+  .main { overflow-anchor: none; }
+  .main {                            /* left column: project list */
+    flex: 1;
+    min-height: 0;
+    padding-bottom: 29px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: none;
+  }
+  .project-open .images {            /* right column: images and clips */
+    position: fixed;
+    top: var(--header-height);
+    bottom: 0;
+    left: calc(var(--page-left) + var(--list-width) + 15px);
+    right: var(--page-right);
+    align-self: stretch;
+    align-content: start;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: none;
+  }
+  .project-open .images:focus-visible { outline-offset: -2px; }
+  .main::-webkit-scrollbar,
+  .about::-webkit-scrollbar,
+  .project-open .images::-webkit-scrollbar { display: none; }
+  .images .footer { position: static; transform: none; margin-top: 0; }
+}

@@ -1,0 +1,188 @@
+{
+  "title": "Iceland University of the Arts (LHI)",
+  "category": "Brand identity, Signage and Wayfinding",
+  "hidden": false,
+  "text": "A new identity for Listaháskóli Íslands, the Iceland University of the Arts, the country’s only university dedicated to the arts. Launched fall 2026.",
+  "credit": "Co-designed during my employment at karlssonwilker, New York, under the direction of Jan Wilker and Hjalti Karlsson.",
+  "media": [
+    {
+      "_block": "image",
+      "file": "media/lhi-logo-frames.webp",
+      "description": "A grid of stills showing the logo’s square turning in space"
+    },
+    {
+      "_block": "clip",
+      "file": "media/lhi-cube-motion-1.mp4",
+      "description": "The logo’s white square turning like a cube on black",
+      "controls": false
+    },
+    {
+      "_block": "image",
+      "file": "media/lhi-flags.webp",
+      "description": "A row of university flags on tall poles"
+    },
+    {
+      "_block": "image",
+      "file": "media/lhi-facade.webp",
+      "description": "Visitors outside the university, its name in large letters across the glass facade"
+    },
+    {
+      "_block": "image",
+      "file": "media/lhi-studio.webp",
+      "description": "People gathered in a studio, with the window lettering seen from behind"
+    },
+    {
+      "_block": "clip",
+      "file": "media/lhi-cube-motion-2.mp4",
+      "description": "A framed screen on a wall showing the animated logo",
+      "controls": false
+    },
+    {
+      "_block": "pair",
+      "left": {
+        "file": "media/lhi-tote.webp",
+        "description": "Three people talking, one carrying a tote bag with the university’s name"
+      },
+      "right": {
+        "file": "media/lhi-courtyard.webp",
+        "description": "A person on a bench facing the building’s lettering through the trees"
+      }
+    },
+    {
+      "_block": "image",
+      "file": "media/lhi-stationery.webp",
+      "description": "Letterhead, business cards and an envelope with the logo"
+    },
+    {
+      "_block": "pair",
+      "left": {
+        "file": "media/lhi-black-totes.webp",
+        "description": "Black tote bags hanging from a yellow coat stand"
+      },
+      "right": {
+        "file": "media/lhi-auditorium-totes.webp",
+        "description": "Tote bags laid along rows of auditorium seats"
+      }
+    },
+    {
+      "_block": "image",
+      "file": "media/lhi-launch.webp",
+      "description": "A speaker in a dark auditorium with the logo projected behind"
+    },
+    {
+      "_block": "clip",
+      "file": "media/lhi-website-motion.mp4",
+      "description": "The university website on a desktop screen",
+      "controls": false
+    },
+    {
+      "_block": "pair",
+      "left": {
+        "file": "media/lhi-flag.webp",
+        "description": "A single university flag seen through branches"
+      },
+      "right": {
+        "file": "media/lhi-tshirt-motion.mp4",
+        "description": "White T-shirt with a changing grid of logo squares"
+      }
+    },
+    {
+      "_block": "slideshow",
+      "label": "The headline typeface, by Gunnar Vilhjálmsson",
+      "autoplay": false,
+      "images": [
+        {
+          "file": "media/lhi-typeface-1.webp",
+          "description": "Title page of the typeface guide"
+        },
+        {
+          "file": "media/lhi-typeface-2.webp",
+          "description": "The full character set"
+        },
+        {
+          "file": "media/lhi-typeface-3.webp",
+          "description": "The typeface in use as a headline above body text"
+        },
+        {
+          "file": "media/lhi-typeface-4.webp",
+          "description": "Department names set at a large size"
+        },
+        {
+          "file": "media/lhi-typeface-5.webp",
+          "description": "A longer list of department names"
+        },
+        {
+          "file": "media/lhi-typeface-6.webp",
+          "description": "The logos redrawn to match the typeface"
+        },
+        {
+          "file": "media/lhi-typeface-7.webp",
+          "description": "Closing page reading Takk fyrir"
+        }
+      ]
+    },
+    {
+      "_block": "image",
+      "file": "media/lhi-logos.webp",
+      "description": "The primary, secondary and tertiary logos side by side"
+    },
+    {
+      "_block": "image",
+      "file": "media/lhi-window.webp",
+      "description": "The logo displayed in a dark window of a stone building"
+    },
+    {
+      "_block": "clip",
+      "file": "media/lhi-cube-motion-3.mp4",
+      "description": "Three animated versions of the logo over images",
+      "controls": false
+    },
+    {
+      "_block": "pair",
+      "left": {
+        "file": "media/lhi-sculpture-1.webp",
+        "description": "A large black square sculpture outside the university entrance"
+      },
+      "right": {
+        "file": "media/lhi-sculpture-2.webp",
+        "description": "The black square sculpture on open grass, with sky showing through it"
+      }
+    },
+    {
+      "_block": "image",
+      "file": "media/lhi-door-handle.webp",
+      "description": "A black square door handle with the logo on a pink door"
+    },
+    {
+      "_block": "slideshow",
+      "label": "Brand development book and website",
+      "autoplay": false,
+      "images": [
+        {
+          "file": "media/lhi-book-1.webp",
+          "description": "White book titled LHI Brand Development"
+        },
+        {
+          "file": "media/lhi-book-2.webp",
+          "description": "Spread showing an overview of identity explorations"
+        },
+        {
+          "file": "media/lhi-book-3.webp",
+          "description": "Spread with a mossy LHI form in a green landscape"
+        },
+        {
+          "file": "media/lhi-book-4.webp",
+          "description": "Spread titled Bread Archive, with rows of loaves"
+        },
+        {
+          "file": "media/lhi-book-5.webp",
+          "description": "Back cover of the book"
+        },
+        {
+          "file": "media/lhi-book-6.webp",
+          "description": "A web page offering the brand development presentations"
+        }
+      ]
+    }
+  ]
+}

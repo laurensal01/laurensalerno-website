@@ -1,0 +1,123 @@
+{
+  "title": "Alliance Graphique Internationale (AGI)",
+  "category": "Event Programming, Branding and Communications",
+  "hidden": false,
+  "text": "Alliance Graphique Internationale (AGI) is an international association of more than 500 of the world’s leading graphic designers and creative practitioners. Each year, its members gather in a different city for the AGI Congress, accompanied by AGI Open, a public-facing design conference bringing the wider creative community into conversation with AGI members through talks, workshops, and discussions.\n\nFor the first time ever, both came to Iceland in 2026. karlssonwilker spent a year organizing, curating, and designing the week in Hjalti Karlsson’s home country. It opened with the members-only Congress and closed with AGI Open, where more than 40 members took part in lectures, conversations, and workshops with the Icelandic public.\n\nThe identity was designed as a playful visual system rooted in Reykjavík and the character of the Icelandic landscape. Bold typography was paired with an evolving collection of imagery, graphic elements, and unexpected compositions that moved between the natural and the distinctly Icelandic. Rather than relying on a single fixed expression, the identity continually shifted across posters, digital communications, social media, merchandise, environmental graphics, and the event programme, creating a flexible framework that represented both the individuality of the participating designers and the collective energy of AGI gathering in Iceland.",
+  "credit": "Co-designed during my employment at karlssonwilker, New York, under the direction of Jan Wilker and Hjalti Karlsson.",
+  "media": [
+    {
+      "_block": "image",
+      "file": "media/agi-01.webp",
+      "description": "White drink cans with AGI Iceland, Fire & Ice graphics, packed in ice"
+    },
+    {
+      "_block": "clip",
+      "file": "media/agi-intro-motion.mp4",
+      "description": "Film introducing the AGI Iceland identity over a glacier lagoon",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/agi-logos-motion.mp4",
+      "description": "The AGI Open triangle and circle marks animating",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/agi-logo-system-motion.mp4",
+      "description": "The AGI Iceland logo changing shape and proportion",
+      "controls": false
+    },
+    {
+      "_block": "pair",
+      "left": {
+        "file": "media/agi-02.webp",
+        "description": "A person in an Icelandic wool sweater carrying an AGI Iceland tote bag"
+      },
+      "right": {
+        "file": "media/agi-03.webp",
+        "description": "An AGI Iceland name badge on a lanyard, worn over a black jacket"
+      }
+    },
+    {
+      "_block": "image",
+      "file": "media/agi-04.webp",
+      "description": "Front and back of a white AGI Iceland Helper Puffin T-shirt, laid on black lava rock"
+    },
+    {
+      "_block": "image",
+      "file": "media/agi-speaker-posts.webp",
+      "description": "A phone showing a speaker announcement beside a grid of the full series"
+    },
+    {
+      "_block": "image",
+      "file": "media/agi-title-cards.webp",
+      "description": "A grid of stage title cards for speakers and sessions"
+    },
+    {
+      "_block": "pair",
+      "left": {
+        "file": "media/agi-wristbands.webp",
+        "description": "Hands sorting printed event wristbands from a metal bucket"
+      },
+      "right": {
+        "file": "media/agi-programme.webp",
+        "description": "Printed congress programmes stacked in front of an ice bucket"
+      }
+    },
+    {
+      "_block": "image",
+      "file": "media/agi-hosts.webp",
+      "description": "Hjalti Karlsson and Jan Wilker on stage in front of their title card"
+    },
+    {
+      "_block": "slideshow",
+      "label": "AGI Iceland, the event",
+      "autoplay": false,
+      "images": [
+        {
+          "file": "media/agi-event-audience.webp",
+          "description": "A speaker presenting to a full lecture hall"
+        },
+        {
+          "file": "media/agi-event-entrance.webp",
+          "description": "Visitors gathered outside the venue beside a Reykjavík sign"
+        },
+        {
+          "file": "media/agi-event-crowd.webp",
+          "description": "A seated audience reaching out to touch one another’s shoulders"
+        },
+        {
+          "file": "media/agi-event-speaker.webp",
+          "description": "A speaker on stage, mid-gesture"
+        },
+        {
+          "file": "media/agi-event-landscape.webp",
+          "description": "An Icelandic hillside with steaming geothermal ground"
+        },
+        {
+          "file": "media/agi-event-books.webp",
+          "description": "Visitors browsing tables of design books"
+        },
+        {
+          "file": "media/agi-helpers.webp",
+          "description": "Three event helpers wearing Helper Puffin T-shirts"
+        },
+        {
+          "file": "media/agi-event-readers.webp",
+          "description": "Two visitors looking through a book together"
+        },
+        {
+          "file": "media/agi-podium.webp",
+          "description": "A speaker on stage beside a podium with the AGI Open Iceland 2026 sign"
+        }
+      ]
+    },
+    {
+      "_block": "clip",
+      "file": "media/agi-takk-motion.mp4",
+      "description": "A phone showing the closing thank-you post, with puffins flying past",
+      "controls": false
+    }
+  ]
+}

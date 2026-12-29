@@ -1,0 +1,140 @@
+{
+  "title": "Charles & Ray Eames Foundation",
+  "category": "Brand identity, Signage and Wayfinding",
+  "hidden": false,
+  "text": "The new identity for the Charles and Ray Eames Foundation is built on a modular system derived directly from the foundation’s name—Charles, &, Ray, Eames, and Foundation—each element functioning as a flexible editorial tool to organize content and meaning across communications. This semantic framework allows the identity to distinguish between individual legacies, collaborative work, the broader studio ethos, and the institution itself, forming a structured yet adaptable system.\n\nVisually, this approach is complemented by a language inspired by the vastness of the Eames archive, where asterisk-like “footnotes” create a dynamic, expandable design vocabulary. The result is an identity that prioritizes structure and clarity while encouraging play, enabling the foundation to communicate its mission without relying solely on the familiar visual output of the Eameses.\n\nMore to come.",
+  "credit": "Co-designed during my employment at karlssonwilker, New York, under the direction of Jan Wilker and Hjalti Karlsson.",
+  "media": [
+    {
+      "_block": "clip",
+      "file": "media/eames-wordmark-motion.mp4",
+      "description": "The foundation’s wordmark animating through its footnotes",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/eames-icons-motion.mp4",
+      "description": "Colored footnote symbols moving over a photograph of the Eames House interior",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/eames-footnotes-motion.mp4",
+      "description": "Footnote text forming changing shapes around the wordmark",
+      "controls": false
+    },
+    {
+      "_block": "image",
+      "file": "media/eames-01.webp",
+      "description": "Fifteen variations of the Charles & Ray Eames Foundation wordmark, each combined with footnote-style text in a different shape"
+    },
+    {
+      "_block": "image",
+      "file": "media/eames-02.webp",
+      "description": "Eighteen more wordmark variations, with text set in spirals, grids, circles and diagonals"
+    },
+    {
+      "_block": "clip",
+      "file": "media/eames-folding-card-motion.mp4",
+      "description": "A hand unfolding an accordion business card",
+      "controls": false
+    },
+    {
+      "_block": "image",
+      "file": "media/eames-03.webp",
+      "description": "A hand holding a white business card printed with the Charles & Ray Eames Foundation wordmark"
+    },
+    {
+      "_block": "image",
+      "file": "media/eames-folding-card.webp",
+      "description": "The accordion business card fully unfolded, with photographs and text on each panel"
+    },
+    {
+      "_block": "pair",
+      "left": {
+        "file": "media/eames-tshirt.webp",
+        "description": "White T-shirt with the wordmark crossed by a column of footnote text"
+      },
+      "right": {
+        "file": "media/eames-charles-ray.webp",
+        "description": "Black-and-white photograph of Charles and Ray Eames with a red triangle and pink cross over it"
+      }
+    },
+    {
+      "_block": "slideshow",
+      "label": "The foundation’s book",
+      "autoplay": false,
+      "images": [
+        {
+          "file": "media/eames-book-cover.webp",
+          "description": "White book with the wordmark across its cover"
+        },
+        {
+          "file": "media/eames-book-spread-1.webp",
+          "description": "Book open to a portrait of Charles and Ray Eames beside a page of text"
+        },
+        {
+          "file": "media/eames-book-spread-2.webp",
+          "description": "Book open to a page of curving text beside a photograph"
+        },
+        {
+          "file": "media/eames-book-spread-3.webp",
+          "description": "Book open to a grid of archive photographs"
+        },
+        {
+          "file": "media/eames-book-spread-4.webp",
+          "description": "Book open to a grid of close-ups beside an aerial view of a picnic"
+        },
+        {
+          "file": "media/eames-book-back.webp",
+          "description": "Back cover of the book, with footnote text radiating from the center"
+        }
+      ]
+    },
+    {
+      "_block": "clip",
+      "file": "media/eames-totes-motion.mp4",
+      "description": "Tote bags cycling through versions of the wordmark",
+      "controls": false
+    },
+    {
+      "_block": "heading",
+      "text": "Additional Explorations"
+    },
+    {
+      "_block": "slideshow",
+      "label": "Additional explorations",
+      "autoplay": true,
+      "images": [
+        {
+          "file": "media/eames-explorations-1.webp",
+          "description": "A sheet of early logo explorations in many typographic styles"
+        },
+        {
+          "file": "media/eames-explorations-2.webp",
+          "description": "Logo explorations based on tapering, folded letterforms"
+        },
+        {
+          "file": "media/eames-explorations-3.webp",
+          "description": "Exploration mixing outlined and patterned letters"
+        },
+        {
+          "file": "media/eames-explorations-4.webp",
+          "description": "Exploration with the word Eames picked out vertically in black"
+        },
+        {
+          "file": "media/eames-explorations-5.webp",
+          "description": "Exploration connecting letters of Charles to small footnotes"
+        },
+        {
+          "file": "media/eames-explorations-6.webp",
+          "description": "Exploration with lines linking each word to a list of footnotes"
+        },
+        {
+          "file": "media/eames-explorations-7.webp",
+          "description": "A tighter version of the lines linking the name to its footnotes"
+        }
+      ]
+    }
+  ]
+}

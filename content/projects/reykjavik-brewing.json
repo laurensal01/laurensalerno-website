@@ -1,0 +1,99 @@
+{
+  "title": "Reykjavik Brewing Co.",
+  "category": "Packaging & Motion Design",
+  "hidden": false,
+  "text": "A series of 3D and motion studies created to introduce karlssonwilker’s new identity and packaging for Reykjavík Brewing Co., translating the brand’s graphic language into animated compositions that extend the identity beyond the physical can.",
+  "credit": "Co-designed during my employment at karlssonwilker, New York, under the direction of Jan Wilker and Hjalti Karlsson.",
+  "media": [
+    {
+      "_block": "clip",
+      "file": "media/rvk-cans-raining.mp4",
+      "description": "Beer cans tumbling through black space",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-logo-evolution.mp4",
+      "description": "The Reykjavík Brewing Co. logo evolving step by step",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-ice.mp4",
+      "description": "The Hrím can breaking out of ice",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-sand.mp4",
+      "description": "The Lager can standing in dark water between rocks",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-grass.mp4",
+      "description": "The Pale Ale can among moss and mist",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-fire.mp4",
+      "description": "The Kopar Klassik can surrounded by fire and lava",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-launch.mp4",
+      "description": "Rows of cans on a table in front of patterned wallpaper",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-gradient-hrim.mp4",
+      "description": "The Hrím can moving across a blue gradient",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-gradient-lager.mp4",
+      "description": "The Lager can moving across a yellow gradient",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-gradient-pale-ale.mp4",
+      "description": "The Pale Ale can moving across a green gradient",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-gradient-kopar.mp4",
+      "description": "Kopar Klassik cans moving across a copper gradient",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-gradient-all.mp4",
+      "description": "All four gradient animations in a grid",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-box.mp4",
+      "description": "A patterned box folding itself together",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-mural.mp4",
+      "description": "The brewery’s patterned mural animating around its logo",
+      "controls": false
+    },
+    {
+      "_block": "clip",
+      "file": "media/rvk-flag.mp4",
+      "description": "A brewery flag flying against a blue sky",
+      "controls": false
+    }
+  ]
+}
