@@ -2,7 +2,81 @@
   "title": "Grayson Perry & The Art of\nBeing Respectable",
   "category": "Brand identity",
   "hidden": false,
-  "text": "",
-  "credit": "",
-  "media": []
+  "text": "Grayson Perry and the Art of Being Respectable is the British artist's first solo exhibition in Mexico, a look at social mobility, class and taste told through tapestries, ceramics and prints. In collaboration with the Amparo and Manuel Foundation, the British Council, we created the brand identity and exhibition design for the show, which tours 3 locations across Mexico including, the Museo de Arte Contemporáneo de San Luis Potosí, Museo Franz Mayer in Mexico City and Museo Cabañas in Guadalajara between 2026 and 2027.\n\nAt its center is The Vanity of Small Differences (2012), six monumental tapestries charting Tim Rakewell's rise from a working-class upbringing to tech wealth and his eventual fall, a contemporary take on Hogarth's A Rake's Progress, shown alongside the original engravings. Perry works across ceramics, tapestry and printmaking to examine identity, gender and status.",
+  "credit": "Co-designed during my employment at karlssonwilker, New York, under the direction of Jan Wilker and Hjalti Karlsson.",
+  "media": [
+    {
+      "file": "media/GP Mexico/gp-theartofbeingrespectable-banner07.png",
+      "_block": "image"
+    },
+    {
+      "file": "media/gp-theartofbeingrespectable-posters8-v2.png",
+      "_block": "image"
+    },
+    {
+      "left": {
+        "file": "media/gp-highres.png"
+      },
+      "right": {
+        "file": "media/kw-amma-gp-website-04.png"
+      },
+      "_block": "pair"
+    },
+    {
+      "file": "media/kw-amma-gp-website-11.png",
+      "_block": "image"
+    },
+    {
+      "left": {
+        "file": "media/kw-amma-gp-website-12-1.png"
+      },
+      "right": {
+        "file": "media/kw-amma-gp-website-13.png"
+      },
+      "_block": "pair"
+    },
+    {
+      "file": "media/kw-amma-gp-website-10.png",
+      "_block": "image"
+    },
+    {
+      "left": {
+        "file": "media/kw-amma-gp-website-08.png"
+      },
+      "right": {
+        "file": "media/kw-amma-gp-website-09.png"
+      },
+      "_block": "pair"
+    },
+    {
+      "file": "media/kw-amma-gp-website-13-1.png",
+      "_block": "image"
+    },
+    {
+      "left": {
+        "file": "media/kw-amma-gp-website-10-1.png"
+      },
+      "right": {
+        "file": "media/kw-amma-gp-website-11-1.png"
+      },
+      "_block": "pair"
+    },
+    {
+      "left": {
+        "file": "media/kw-amma-gp-website-07.png"
+      },
+      "right": {
+        "file": "media/kw-amma-gp-website-07-1.png"
+      },
+      "_block": "pair"
+    },
+    {
+      "file": "media/kw-amma-gp-website-12.png",
+      "_block": "image"
+    },
+    {
+      "file": "media/kw-amma-gp-website-14.png",
+      "_block": "image"
+    }
+  ]
 }
