@@ -6,39 +6,38 @@
   "credit": "Co-designed during my employment at karlssonwilker, New York, under the direction of Jan Wilker and Hjalti Karlsson.",
   "media": [
     {
-      "_block": "image",
-      "file": "media/lhi-logo-frames.webp",
-      "description": "A grid of stills showing the logo’s square turning in space"
-    },
-    {
-      "_block": "clip",
       "file": "media/lhi-cube-motion-1.mp4",
       "description": "The logo’s white square turning like a cube on black",
-      "controls": false
+      "controls": false,
+      "_block": "clip"
     },
     {
-      "_block": "image",
+      "file": "media/lhi-logo-frames.webp",
+      "description": "A grid of stills showing the logo’s square turning in space",
+      "_block": "image"
+    },
+    {
       "file": "media/lhi-flags.webp",
-      "description": "A row of university flags on tall poles"
+      "description": "A row of university flags on tall poles",
+      "_block": "image"
     },
     {
-      "_block": "image",
       "file": "media/lhi-facade.webp",
-      "description": "Visitors outside the university, its name in large letters across the glass facade"
+      "description": "Visitors outside the university, its name in large letters across the glass facade",
+      "_block": "image"
     },
     {
-      "_block": "image",
       "file": "media/lhi-studio.webp",
-      "description": "People gathered in a studio, with the window lettering seen from behind"
+      "description": "People gathered in a studio, with the window lettering seen from behind",
+      "_block": "image"
     },
     {
-      "_block": "clip",
       "file": "media/lhi-cube-motion-2.mp4",
       "description": "A framed screen on a wall showing the animated logo",
-      "controls": false
+      "controls": false,
+      "_block": "clip"
     },
     {
-      "_block": "pair",
       "left": {
         "file": "media/lhi-tote.webp",
         "description": "Three people talking, one carrying a tote bag with the university’s name"
@@ -46,15 +45,15 @@
       "right": {
         "file": "media/lhi-courtyard.webp",
         "description": "A person on a bench facing the building’s lettering through the trees"
-      }
+      },
+      "_block": "pair"
     },
     {
-      "_block": "image",
       "file": "media/lhi-stationery.webp",
-      "description": "Letterhead, business cards and an envelope with the logo"
+      "description": "Letterhead, business cards and an envelope with the logo",
+      "_block": "image"
     },
     {
-      "_block": "pair",
       "left": {
         "file": "media/lhi-black-totes.webp",
         "description": "Black tote bags hanging from a yellow coat stand"
@@ -62,21 +61,21 @@
       "right": {
         "file": "media/lhi-auditorium-totes.webp",
         "description": "Tote bags laid along rows of auditorium seats"
-      }
+      },
+      "_block": "pair"
     },
     {
-      "_block": "image",
       "file": "media/lhi-launch.webp",
-      "description": "A speaker in a dark auditorium with the logo projected behind"
+      "description": "A speaker in a dark auditorium with the logo projected behind",
+      "_block": "image"
     },
     {
-      "_block": "clip",
       "file": "media/lhi-website-motion.mp4",
       "description": "The university website on a desktop screen",
-      "controls": false
+      "controls": false,
+      "_block": "clip"
     },
     {
-      "_block": "pair",
       "left": {
         "file": "media/lhi-flag.webp",
         "description": "A single university flag seen through branches"
@@ -84,10 +83,10 @@
       "right": {
         "file": "media/lhi-tshirt-motion.mp4",
         "description": "White T-shirt with a changing grid of logo squares"
-      }
+      },
+      "_block": "pair"
     },
     {
-      "_block": "slideshow",
       "label": "The headline typeface, by Gunnar Vilhjálmsson",
       "autoplay": false,
       "images": [
@@ -119,26 +118,26 @@
           "file": "media/lhi-typeface-7.webp",
           "description": "Closing page reading Takk fyrir"
         }
-      ]
+      ],
+      "_block": "slideshow"
     },
     {
-      "_block": "image",
       "file": "media/lhi-logos.webp",
-      "description": "The primary, secondary and tertiary logos side by side"
+      "description": "The primary, secondary and tertiary logos side by side",
+      "_block": "image"
     },
     {
-      "_block": "image",
       "file": "media/lhi-window.webp",
-      "description": "The logo displayed in a dark window of a stone building"
+      "description": "The logo displayed in a dark window of a stone building",
+      "_block": "image"
     },
     {
-      "_block": "clip",
       "file": "media/lhi-cube-motion-3.mp4",
       "description": "Three animated versions of the logo over images",
-      "controls": false
+      "controls": false,
+      "_block": "clip"
     },
     {
-      "_block": "pair",
       "left": {
         "file": "media/lhi-sculpture-1.webp",
         "description": "A large black square sculpture outside the university entrance"
@@ -146,15 +145,15 @@
       "right": {
         "file": "media/lhi-sculpture-2.webp",
         "description": "The black square sculpture on open grass, with sky showing through it"
-      }
+      },
+      "_block": "pair"
     },
     {
-      "_block": "image",
       "file": "media/lhi-door-handle.webp",
-      "description": "A black square door handle with the logo on a pink door"
+      "description": "A black square door handle with the logo on a pink door",
+      "_block": "image"
     },
     {
-      "_block": "slideshow",
       "label": "Brand development book and website",
       "autoplay": false,
       "images": [
@@ -182,7 +181,8 @@
           "file": "media/lhi-book-6.webp",
           "description": "A web page offering the brand development presentations"
         }
-      ]
+      ],
+      "_block": "slideshow"
     }
   ]
 }
