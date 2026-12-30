@@ -5,7 +5,7 @@
   --background: #000;
   --text: #fff;
   --accent: #00ff22;        /* green labels, hover and focus */
-  --card-border: #d9d9d9;
+  --card-border: #333;       /* outline of closed projects: 80% black */
 
   --size-heading: 36px;     /* laurensalerno / about */
   --size-title: 20px;       /* project titles, footer */
